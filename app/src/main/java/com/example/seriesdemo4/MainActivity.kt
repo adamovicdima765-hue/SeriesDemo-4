@@ -1,5 +1,5 @@
 
-package com.example.seriesdemo
+package com.example.seriesdemo4
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -27,9 +27,9 @@ class MainActivity : ComponentActivity() {
 
 @Composable
 fun SeriesApp() {
-    var sum by remember { mutableStateOf(0.0) }
-    var lastTerm by remember { mutableStateOf(0.0) }
-    var count by remember { mutableStateOf(0) }
+    var sum by remember { mutableDoubleStateOf(0.0) }
+    var lastTerm by remember { mutableDoubleStateOf(0.0) }
+    var count by remember { mutableIntStateOf(0) }
     var calculated by remember { mutableStateOf(false) }
 
     val epsilon = 0.001

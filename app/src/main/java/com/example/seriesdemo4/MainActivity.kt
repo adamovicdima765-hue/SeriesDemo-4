@@ -59,6 +59,12 @@ fun SeriesApp() {
             text = "Точность: $epsilon",
             fontSize = 16.sp
         )
+        Spacer(modifier = Modifier.height(8.dp))
+
+        Text(
+            text = "Условие остановки: |aₙ| < ε",
+            fontSize = 14.sp
+        )
 
         Spacer(modifier = Modifier.height(24.dp))
 

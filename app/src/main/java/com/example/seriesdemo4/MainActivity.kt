@@ -92,6 +92,17 @@ fun SeriesApp() {
         ) {
             Text("Вычислить сумму")
         }
+        OutlinedButton(
+            onClick = {
+                sum = 0.0
+                lastTerm = 0.0
+                count = 0
+                calculated = false
+            },
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Text("Сбросить результаты")
+        }
 
         Spacer(modifier = Modifier.height(24.dp))
 
